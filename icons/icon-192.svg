@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <!-- Background rounded square -->
+  <rect width="192" height="192" rx="36" fill="#1a2744"/>
+
+  <!-- Gauge ring: 240° arc from 210° to 330° -->
+  <path d="M 51.8 82.5 A 51 51 0 1 1 140.2 82.5"
+        stroke="#38bdf8" stroke-width="9" fill="none" stroke-linecap="round"/>
+
+  <!-- Pass zone highlight: green arc from 290° to 330° -->
+  <path d="M 113.4 60.0 A 51 51 0 0 1 140.2 82.5"
+        stroke="#22c55e" stroke-width="9" fill="none" stroke-linecap="round"/>
+
+  <!-- Tick marks at 210°, 240°, 270°, 300°, 330° -->
+  <line x1="51.8"  y1="82.5"  x2="60.2"  y2="87.3"  stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="70.5"  y1="63.8"  x2="76.2"  y2="72.7"  stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="96.0"  y1="57.0"  x2="96.0"  y2="66.9"  stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="121.5" y1="63.8"  x2="115.8" y2="72.7"  stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="140.2" y1="82.5"  x2="131.8" y2="87.3"  stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Needle pointing to ~320° (pass zone) -->
+  <line x1="86.6" y1="115.7" x2="129.2" y2="80.2"
+        stroke="#f0e040" stroke-width="7.5" stroke-linecap="round"/>
+
+  <!-- Center pivot hub -->
+  <circle cx="96" cy="108" r="9"   fill="#2563eb"/>
+  <circle cx="96" cy="108" r="4.5" fill="#1a2744"/>
+
+  <!-- Checkmark badge -->
+  <circle cx="150" cy="150" r="28.5" fill="#0f1629"/>
+  <circle cx="150" cy="150" r="24"   fill="#22c55e"/>
+  <polyline points="139.5,150 147,159 163.5,139.5"
+            stroke="white" stroke-width="6" fill="none"
+            stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
